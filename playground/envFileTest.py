@@ -1,4 +1,3 @@
-import requests
 import os # this is so that python can read .env
 # from dotenv import load_dotenv # this is so that python can read .env
 

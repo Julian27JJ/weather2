@@ -1,0 +1,17 @@
+services:
+
+  db: # service name
+    container_name: pg_container
+    image: postgres:19.0
+    ports:
+      - ${pg_port}:5432
+    environment:
+      POSTGRES_DB: ${pg_db}
+      POSTGRES_USER: ${pg_user}
+      POSTGRES_PASSWORD: ${pg_password}
+    volumes:
+      # - ./BindImageData/postgres/data:/var/lib/postgresql/19/docker # ./BindImageData/postgres/data creates the directory in the workspace folder
+      - postgres_data:/var/lib/postgresql # if using the 19 path there will be minor issues with unnamed volumes create on each compose up
+
+volumes:
+  postgres_data:
