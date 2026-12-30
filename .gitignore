@@ -2,3 +2,4 @@
 # should .gitignore be there ?
 .vscode
 .env
+.venv
