@@ -1,6 +1,7 @@
-# should .vscode be there ?
-# should .gitignore be there ?
+# should .vscode be here ?
+# should .gitignore be here ?
 .vscode
 .env
 .venv
 ingest/__pycache__
+/playground

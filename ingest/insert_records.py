@@ -8,7 +8,7 @@ def connect_to_db():
     try:
         conn = psycopg.connect(
             host= "localhost",
-            port= 5000,
+            port= os.getenv("pg_port"),
             dbname= os.getenv("pg_db"),
             user= os.getenv("pg_user"),
             password= os.getenv("pg_password"),
